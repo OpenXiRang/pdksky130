@@ -1,0 +1,21 @@
+name: pdksky130
+version: 0.1.0
+spec: '2.0'
+kind: target
+lang:
+- bsv
+provides:
+- tech.sram
+- tech.pad
+- tech.clk
+- tech.pwr
+- tech.flow
+deps:
+  xrabi: ^0.1
+identity:
+  slug: pdksky130-openxirang-target
+  display_name: SkyWater 130nm Physical Target Provider
+  summary: Sky130HD + OpenRAM TechABI socket provider and 130nm PriceABI calibration
+    package.
+  category: infrastructure
+  maturity: simulated
