@@ -1,0 +1,13 @@
+platform: sky130hd
+design: mkGpioWrap_16
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
+  0.68+post, KLayout 0.30.14)
+gds_bytes: 1471252
+gds_sha256: fc297978358ff846082bd0a697e6b679351a39c3aba637b2f0cf888207a87804
+klayout_top: mkGpioWrap_16
+klayout_cells: 67
+bbox_um:
+- 0.0
+- 0.0
+- 180.0
+- 180.0
