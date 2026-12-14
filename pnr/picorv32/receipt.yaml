@@ -1,0 +1,14 @@
+platform: sky130hd
+design: picorv32
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 13773554
+gds_sha256: 47b3a03e3c239c1b2f63d611bf0be8aa542e9ec942b8df034585d359e7fe8994
+klayout_top: picorv32
+klayout_cells: 136
+bbox_um:
+- 0.0
+- 0.0
+- 700.0
+- 700.0
+wns_ns: 0.0
+tns_ns: 0.0

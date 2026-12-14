@@ -37,3 +37,5 @@ $ ran build <target> --target pdksky130
 
 Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.0](LICENSE-MULAN).
 - OpenSTA (`50 MHz`): `91` L4 IPs measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1471252` B, `180.0x180.0` um, sha256 `fc297978358f`).
+
+- Full RTL-to-GDSII PnR receipts (`pnr/gpio/`, `pnr/picorv32/`).
