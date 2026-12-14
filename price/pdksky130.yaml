@@ -10,3 +10,584 @@ error:
 corner:
   pdk: sky130
   freq_mhz: 50
+sta: false
+note: pre-STA Liberty-mapped area (unconstrained; timing/STA not run)
+source: sky130_fd_sc_hd__tt_025C_1v80.lib (OpenROAD-flow-scripts sky130hd) + yosys
+  (oss-cad-suite 20260827)
+entries:
+  aclint:
+    base:
+      fixed: 8237.9
+    cells: 1072
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  acpi:
+    base:
+      fixed: 6751.48
+    cells: 875
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  adc:
+    base:
+      fixed: 3293.16
+    cells: 431
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ainfo:
+    base:
+      fixed: 95.09
+    cells: 15
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  alerthdl:
+    base:
+      fixed: 3196.82
+    cells: 405
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  apic:
+    base:
+      fixed: 46535.88
+    cells: 5907
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  aplic:
+    base:
+      fixed: 58826.42
+    cells: 8104
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  audio:
+    base:
+      fixed: 11596.12
+    cells: 1498
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  busprobe:
+    base:
+      fixed: 10653.97
+    cells: 1324
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  cache:
+    base:
+      fixed: 11151.95
+    cells: 1453
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  can:
+    base:
+      fixed: 40082.19
+    cells: 5333
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  cordic:
+    base:
+      fixed: 19399.86
+    cells: 2559
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  crc:
+    base:
+      fixed: 13808.24
+    cells: 1883
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  crypto:
+    base:
+      fixed: 345411.28
+    cells: 47177
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  cvfpu:
+    base:
+      fixed: 34207.81
+    cells: 4916
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  cxl:
+    base:
+      fixed: 35502.8
+    cells: 4456
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  dac:
+    base:
+      fixed: 9038.67
+    cells: 1186
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ddrc:
+    base:
+      fixed: 11795.06
+    cells: 1490
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  dma:
+    base:
+      fixed: 14475.13
+    cells: 1955
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  dvp:
+    base:
+      fixed: 20791.19
+    cells: 2675
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  efuse:
+    base:
+      fixed: 22984.54
+    cells: 2521
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ela:
+    base:
+      fixed: 48076.11
+    cells: 5901
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  erouter:
+    base:
+      fixed: 213159.44
+    cells: 25346
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  espi:
+    base:
+      fixed: 29459.5
+    cells: 3690
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  eswitch:
+    base:
+      fixed: 171450.68
+    cells: 22604
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  etherbone:
+    base:
+      fixed: 48769.27
+    cells: 6165
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  evunit:
+    base:
+      fixed: 6002.01
+    cells: 783
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  fec:
+    base:
+      fixed: 18525.27
+    cells: 2222
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  fft:
+    base:
+      fixed: 146693.19
+    cells: 18834
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  fir:
+    base:
+      fixed: 178178.39
+    cells: 25650
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  gic:
+    base:
+      fixed: 22476.56
+    cells: 3260
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  gpio:
+    base:
+      fixed: 6494.98
+    cells: 756
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  gzip:
+    base:
+      fixed: 60150.19
+    cells: 7354
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  hda:
+    base:
+      fixed: 6142.14
+    cells: 786
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  hdmi:
+    base:
+      fixed: 10132.22
+    cells: 1266
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  hwpe:
+    base:
+      fixed: 29690.98
+    cells: 4071
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  hyperbus:
+    base:
+      fixed: 49254.74
+    cells: 6186
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  i2c:
+    base:
+      fixed: 4003.84
+    cells: 527
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  imsic:
+    base:
+      fixed: 9295.16
+    cells: 1241
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  iommu:
+    base:
+      fixed: 16978.78
+    cells: 2033
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  iopmp:
+    base:
+      fixed: 30879.62
+    cells: 4070
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ipmi:
+    base:
+      fixed: 6100.85
+    cells: 758
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  iso7816:
+    base:
+      fixed: 4236.56
+    cells: 546
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  jesd204:
+    base:
+      fixed: 5611.63
+    cells: 685
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  jpeg:
+    base:
+      fixed: 93983.89
+    cells: 14073
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  keymgr:
+    base:
+      fixed: 13909.59
+    cells: 1683
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  lcctrl:
+    base:
+      fixed: 4406.73
+    cells: 577
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  lcdc:
+    base:
+      fixed: 11497.28
+    cells: 1483
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  lpic:
+    base:
+      fixed: 12529.52
+    cells: 1655
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  mbox:
+    base:
+      fixed: 2738.88
+    cells: 337
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  mil1553:
+    base:
+      fixed: 10120.96
+    cells: 1021
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  mipi:
+    base:
+      fixed: 8785.93
+    cells: 1016
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  nand:
+    base:
+      fixed: 2051.97
+    cells: 255
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  npu:
+    base:
+      fixed: 287041.55
+    cells: 36921
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  nvme:
+    base:
+      fixed: 93841.25
+    cells: 11833
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  onew:
+    base:
+      fixed: 4997.29
+    cells: 621
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  otbn:
+    base:
+      fixed: 46022.89
+    cells: 5665
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pattgen:
+    base:
+      fixed: 7631.07
+    cells: 982
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pcie:
+    base:
+      fixed: 48456.47
+    cells: 4966
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pflash:
+    base:
+      fixed: 90158.97
+    cells: 10567
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pinmux:
+    base:
+      fixed: 16655.97
+    cells: 2069
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pmu:
+    base:
+      fixed: 6048.3
+    cells: 800
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ps2:
+    base:
+      fixed: 5501.53
+    cells: 665
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  puf:
+    base:
+      fixed: 32895.3
+    cells: 3930
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  pwm:
+    base:
+      fixed: 9145.02
+    cells: 1095
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  qei:
+    base:
+      fixed: 8674.57
+    cells: 1095
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  qmem:
+    base:
+      fixed: 8459.36
+    cells: 1001
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rcu:
+    base:
+      fixed: 4023.86
+    cells: 485
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rng:
+    base:
+      fixed: 3851.19
+    cells: 479
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rocc:
+    base:
+      fixed: 9113.74
+    cells: 1232
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rom:
+    base:
+      fixed: 218.96
+    cells: 24
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rtc:
+    base:
+      fixed: 9416.53
+    cells: 1230
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rvcore:
+    base:
+      fixed: 146456.71
+    cells: 20362
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rvdbg:
+    base:
+      fixed: 9228.85
+    cells: 1140
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  rvtrace:
+    base:
+      fixed: 42067.85
+    cells: 4619
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  sata:
+    base:
+      fixed: 8495.65
+    cells: 927
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  scsi:
+    base:
+      fixed: 84917.69
+    cells: 10664
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  sdhci:
+    base:
+      fixed: 186862.97
+    cells: 23870
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  sdram:
+    base:
+      fixed: 7628.57
+    cells: 863
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  serdes:
+    base:
+      fixed: 5969.48
+    cells: 792
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  simdev:
+    base:
+      fixed: 16603.42
+    cells: 2075
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  spacewire:
+    base:
+      fixed: 3036.66
+    cells: 386
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  spi:
+    base:
+      fixed: 7146.85
+    cells: 926
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  spis:
+    base:
+      fixed: 9564.17
+    cells: 1197
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  sram:
+    base:
+      fixed: 366.6
+    cells: 34
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  syscon:
+    base:
+      fixed: 8331.74
+    cells: 998
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  tdc:
+    base:
+      fixed: 11207.0
+    cells: 1378
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  timer:
+    base:
+      fixed: 7688.62
+    cells: 1006
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  tpm:
+    base:
+      fixed: 11697.47
+    cells: 1396
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  tsi:
+    base:
+      fixed: 10744.05
+    cells: 1174
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  typec:
+    base:
+      fixed: 29952.48
+    cells: 3228
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  uart:
+    base:
+      fixed: 5616.64
+    cells: 737
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  ufs:
+    base:
+      fixed: 91241.26
+    cells: 11434
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  usb:
+    base:
+      fixed: 6650.13
+    cells: 861
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  virtio:
+    base:
+      fixed: 19190.91
+    cells: 2401
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
+  wdt:
+    base:
+      fixed: 6810.28
+    cells: 908
+    sta: false
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib + yosys (oss-cad-suite 20260827)
