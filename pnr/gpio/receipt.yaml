@@ -11,3 +11,7 @@ bbox_um:
 - 0.0
 - 180.0
 - 180.0
+klayout_drc_deck: sky130hd/drc/sky130hd_drc.py
+klayout_drc_violations: 0
+klayout_lvs_deck: sky130hd/lvs/sky130hd_lvs.py
+klayout_lvs_status: match

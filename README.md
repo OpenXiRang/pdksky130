@@ -39,3 +39,7 @@ Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.
 - OpenSTA (`50 MHz`): `91` L4 IPs measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1471252` B, `180.0x180.0` um, sha256 `fc297978358f`).
 
 - Full RTL-to-GDSII PnR receipts (`pnr/gpio/`, `pnr/picorv32/`, `pnr/rvcore/`, `pnr/soc_mcu/` — `mkSocMcu` full SoC `177776516` B, `2800.0x2800.0` um, 0 DRC, WNS/TNS `0.0` ns, slack `2.28` ns).
+
+## KLayout DRC/LVS 签核
+
+- `pnr/gpio` (`mkGpioWrap_16`)：Foundry `sky130hd_drc.py` **0 违规**，Foundry `sky130hd_lvs.py` **LVS 通过**（`Netlists match`）。
