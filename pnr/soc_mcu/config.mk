@@ -1,0 +1,10 @@
+export DESIGN_NAME = mkSocMcu
+export PLATFORM = sky130hd
+export VERILOG_FILES = /rtl/mkSocMcu.v /rtl/RegFile.v /rtl/SizedFIFO.v
+export SDC_FILE = /work/pnr/soc_mcu/constraint.sdc
+export DIE_AREA = 0 0 2800 2800
+export CORE_AREA = 40 40 2760 2760
+export PLACE_DENSITY = 0.25
+export CELL_PAD_IN_SITES_GLOBAL_PLACEMENT = 4
+export CELL_PAD_IN_SITES_DETAIL_PLACEMENT = 2
+export SYNTH_MEMORY_MAX_BITS = 65536

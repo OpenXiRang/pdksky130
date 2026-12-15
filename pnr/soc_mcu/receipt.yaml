@@ -1,0 +1,16 @@
+platform: sky130hd
+design: mkSocMcu
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 177776516
+gds_sha256: 9fabd356d3295131f34cb0546c5efac1b6651941cb7182f8517fdb48b4a58301
+klayout_top: mkSocMcu
+klayout_cells: 238
+bbox_um:
+- 0.0
+- 0.0
+- 2800.0
+- 2800.0
+drc_violations: 0
+wns_ns: 0.0
+tns_ns: 0.0
+worst_slack_ns: 2.28
