@@ -1,0 +1,14 @@
+platform: sky130hd
+design: mkRvcoreTop
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest, Yosys, OpenROAD, KLayout)
+gds_bytes: 76730246
+gds_sha256: daedc8c8232fb43cfca4e6ed620141d00da2b1ea61b5a2f2b43213cecb15b5c1
+klayout_top: mkRvcoreTop
+klayout_cells: 215
+bbox_um:
+- 0.0
+- 0.0
+- 1800.0
+- 1800.0
+wns_ns: 0.0
+tns_ns: 0.0

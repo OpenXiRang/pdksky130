@@ -1,0 +1,10 @@
+export DESIGN_NAME = mkRvcoreTop
+export PLATFORM = sky130hd
+export VERILOG_FILES = /rtl/mkRvcoreTop.v
+export SDC_FILE = /work/pnr/rvcore/constraint.sdc
+export DIE_AREA = 0 0 1800 1800
+export CORE_AREA = 40 40 1760 1760
+export PLACE_DENSITY = 0.35
+export CELL_PAD_IN_SITES_GLOBAL_PLACEMENT = 4
+export CELL_PAD_IN_SITES_DETAIL_PLACEMENT = 2
+export SYNTH_MEMORY_MAX_BITS = 65536
