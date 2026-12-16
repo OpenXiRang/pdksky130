@@ -20,8 +20,8 @@
 
 ### PriceABI Calibration
 
-- **Entries**: `96` BSV-emitted modules (`sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys).
-- **Scope**: `sta: false` (pre-STA Liberty-mapped area in `um2`; timing/STA not run).
+- **Entries**: `109` packages measured (`sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys + OpenSTA `50 MHz`).
+- **Scope**: `109/109` `sta: true` (`WNS`/`TNS`/`slack_ns`/`fmax_mhz` all measured).
 
 ### Usage
 
@@ -36,7 +36,7 @@ $ ran build <target> --target pdksky130
 ### License
 
 Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.0](LICENSE-MULAN).
-- OpenSTA (`50 MHz`): `91` L4 IPs measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1471252` B, `180.0x180.0` um, sha256 `fc297978358f`).
+- OpenSTA (`50 MHz`): `109/109` entries measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1471252` B, `180.0x180.0` um, sha256 `fc297978358f`).
 
 - Full RTL-to-GDSII PnR receipts (`pnr/gpio/`, `pnr/picorv32/`, `pnr/rvcore/`, `pnr/soc_mcu/` — `mkSocMcu` full SoC `177776516` B, `2800.0x2800.0` um, 0 DRC, WNS/TNS `0.0` ns, slack `2.28` ns).
 
