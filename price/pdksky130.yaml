@@ -11,9 +11,8 @@ corner:
   pdk: sky130
   freq_mhz: 50
 sta: true
-note: 109 entries measured via Yosys + OpenSTA (109/109 sta:true).
-source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD
-  OpenSTA 26Q4
+note: 119 entries measured via Yosys + OpenSTA (119/119 sta:true).
+source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
 entries:
   aclint:
     base:
@@ -24,8 +23,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.688
     fmax_mhz: 88.4
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   acpi:
     base:
       fixed: 6833.0
@@ -35,8 +33,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.169
     fmax_mhz: 101.72
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   adc:
     base:
       fixed: 3319.0
@@ -46,8 +43,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.179
     fmax_mhz: 101.82
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ainfo:
     base:
       fixed: 111.0
@@ -57,8 +53,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 11.473
     fmax_mhz: 117.27
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   alerthdl:
     base:
       fixed: 3281.0
@@ -68,8 +63,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.024
     fmax_mhz: 100.24
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   amba:
     base:
       fixed: 3409.52
@@ -79,8 +73,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.5
     fmax_mhz: 181.82
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   apic:
     base:
       fixed: 46623.0
@@ -90,8 +83,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.866
     fmax_mhz: 89.81
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   aplic:
     base:
       fixed: 58923.0
@@ -101,8 +93,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.702
     fmax_mhz: 81.31
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   audio:
     base:
       fixed: 11662.0
@@ -112,8 +103,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.402
     fmax_mhz: 94.36
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   avalon:
     base:
       fixed: 3448.31
@@ -123,8 +113,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 16.81
     fmax_mhz: 313.48
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  blitter:
+    base:
+      fixed: 4817.12
+    cells: 695
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 13.72
+    fmax_mhz: 159.24
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   bridge:
     base:
       fixed: 11586.11
@@ -134,8 +133,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.81
     fmax_mhz: 192.68
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   busprobe:
     base:
       fixed: 13758.2
@@ -145,8 +143,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.946
     fmax_mhz: 99.46
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cache:
     base:
       fixed: 408281.57
@@ -156,8 +153,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.304
     fmax_mhz: 63.71
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   can:
     base:
       fixed: 56040.0
@@ -167,8 +163,17 @@ entries:
     tns_ns: -1595.13
     slack_ns: -6.438
     fmax_mhz: 37.82
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  canxl:
+    base:
+      fixed: 628.1
+    cells: 80
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 17.81
+    fmax_mhz: 456.62
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   cohdir:
     base:
       fixed: 22651.72
@@ -178,8 +183,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 12.7
     fmax_mhz: 136.99
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cordic:
     base:
       fixed: 19725.0
@@ -189,8 +193,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.468
     fmax_mhz: 86.72
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   crc:
     base:
       fixed: 14633.0
@@ -200,8 +203,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.73
     fmax_mhz: 51.89
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   crypto:
     base:
       fixed: 350265.0
@@ -211,8 +213,7 @@ entries:
     tns_ns: -80583.89
     slack_ns: -84.362
     fmax_mhz: 9.58
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cvfpu:
     base:
       fixed: 37281.0
@@ -222,8 +223,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.661
     fmax_mhz: 51.71
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   cxl:
     base:
       fixed: 35777.0
@@ -233,8 +233,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.86
     fmax_mhz: 82.37
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dac:
     base:
       fixed: 9155.0
@@ -244,8 +243,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.859
     fmax_mhz: 89.76
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  dcls:
+    base:
+      fixed: 2549.95
+    cells: 316
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 18.43
+    fmax_mhz: 636.94
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   ddrc:
     base:
       fixed: 11900.0
@@ -255,8 +263,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.261
     fmax_mhz: 102.68
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   dma:
     base:
       fixed: 15860.0
@@ -266,8 +273,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 6.437
     fmax_mhz: 73.73
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  dsi:
+    base:
+      fixed: 671.89
+    cells: 50
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 19.07
+    fmax_mhz: 1075.27
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   dvp:
     base:
       fixed: 21154.0
@@ -277,8 +293,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.073
     fmax_mhz: 83.84
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  edp:
+    base:
+      fixed: 807.02
+    cells: 103
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 18.44
+    fmax_mhz: 641.03
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   efuse:
     base:
       fixed: 23082.0
@@ -288,8 +313,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.088
     fmax_mhz: 91.64
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ela:
     base:
       fixed: 48243.0
@@ -299,8 +323,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.775
     fmax_mhz: 97.8
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   erouter:
     base:
       fixed: 809981.0
@@ -310,8 +333,7 @@ entries:
     tns_ns: -17783.67
     slack_ns: -81.023
     fmax_mhz: 9.9
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   espi:
     base:
       fixed: 29643.0
@@ -321,8 +343,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.049
     fmax_mhz: 91.32
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   eswitch:
     base:
       fixed: 300212.0
@@ -332,8 +353,7 @@ entries:
     tns_ns: -8.81
     slack_ns: -0.86
     fmax_mhz: 47.94
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   eth:
     base:
       fixed: 127268.0
@@ -343,8 +363,8 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.83
     fmax_mhz: 52.16
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4 (mkEthWrap_64 bufWords=64)
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+      (mkEthWrap_64 bufWords=64)
   etherbone:
     base:
       fixed: 48680.0
@@ -354,8 +374,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.911
     fmax_mhz: 90.18
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   evunit:
     base:
       fixed: 6090.0
@@ -365,8 +384,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.243
     fmax_mhz: 92.96
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fec:
     base:
       fixed: 18877.0
@@ -376,8 +394,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.743
     fmax_mhz: 97.49
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fft:
     base:
       fixed: 145052.0
@@ -387,8 +404,7 @@ entries:
     tns_ns: -5802.77
     slack_ns: -7.085
     fmax_mhz: 36.92
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   fir:
     base:
       fixed: 179784.0
@@ -398,8 +414,7 @@ entries:
     tns_ns: -1716.09
     slack_ns: -7.591
     fmax_mhz: 36.24
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gic:
     base:
       fixed: 23426.0
@@ -409,8 +424,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 3.284
     fmax_mhz: 59.82
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gpio:
     base:
       fixed: 6571.0
@@ -420,8 +434,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.119
     fmax_mhz: 101.2
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   gzip:
     base:
       fixed: 1492742.0
@@ -431,8 +444,7 @@ entries:
     tns_ns: -9466764.0
     slack_ns: -513.701
     fmax_mhz: 1.87
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hda:
     base:
       fixed: 6140.0
@@ -442,8 +454,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.131
     fmax_mhz: 92.0
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hdmi:
     base:
       fixed: 10240.0
@@ -453,8 +464,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.905
     fmax_mhz: 99.06
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  hrpwm:
+    base:
+      fixed: 1119.82
+    cells: 162
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 17.45
+    fmax_mhz: 392.16
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   hwpe:
     base:
       fixed: 36604.0
@@ -464,8 +484,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.112
     fmax_mhz: 77.59
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   hyperbus:
     base:
       fixed: 49521.0
@@ -475,8 +494,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.649
     fmax_mhz: 96.61
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   i2c:
     base:
       fixed: 7427.0
@@ -486,8 +504,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.677
     fmax_mhz: 107.26
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   imsic:
     base:
       fixed: 9188.0
@@ -497,8 +514,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.981
     fmax_mhz: 90.75
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iommu:
     base:
       fixed: 11351.0
@@ -508,8 +524,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.213
     fmax_mhz: 92.7
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iopmp:
     base:
       fixed: 31205.0
@@ -519,8 +534,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.332
     fmax_mhz: 93.74
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ipmi:
     base:
       fixed: 6241.0
@@ -530,8 +544,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.892
     fmax_mhz: 98.93
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   iso7816:
     base:
       fixed: 4309.0
@@ -541,8 +554,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.303
     fmax_mhz: 93.48
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  isp:
+    base:
+      fixed: 603.08
+    cells: 71
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 18.84
+    fmax_mhz: 862.07
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   jesd204:
     base:
       fixed: 6585.0
@@ -552,8 +574,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.929
     fmax_mhz: 110.24
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   jpeg:
     base:
       fixed: 96553.0
@@ -563,8 +584,7 @@ entries:
     tns_ns: -7810.24
     slack_ns: -113.784
     fmax_mhz: 7.47
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   keymgr:
     base:
       fixed: 13867.0
@@ -574,8 +594,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.903
     fmax_mhz: 99.04
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   lcctrl:
     base:
       fixed: 4412.0
@@ -585,8 +604,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.933
     fmax_mhz: 99.33
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   lcdc:
     base:
       fixed: 11809.0
@@ -596,8 +614,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.096
     fmax_mhz: 91.71
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  lpddr4:
+    base:
+      fixed: 307.8
+    cells: 38
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 18.45
+    fmax_mhz: 645.16
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   lpic:
     base:
       fixed: 12593.0
@@ -607,8 +634,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.858
     fmax_mhz: 82.36
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mbox:
     base:
       fixed: 2907.0
@@ -618,8 +644,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.412
     fmax_mhz: 104.3
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mil1553:
     base:
       fixed: 10221.0
@@ -629,8 +654,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.396
     fmax_mhz: 94.3
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   mipi:
     base:
       fixed: 8865.0
@@ -640,8 +664,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.944
     fmax_mhz: 99.44
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   nand:
     base:
       fixed: 2116.0
@@ -651,8 +674,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.644
     fmax_mhz: 106.88
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   noc:
     base:
       fixed: 55480.71
@@ -662,8 +684,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 5.09
     fmax_mhz: 67.07
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   npu:
     base:
       fixed: 309233.0
@@ -673,8 +694,7 @@ entries:
     tns_ns: -6438.29
     slack_ns: -13.786
     fmax_mhz: 29.6
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   nvme:
     base:
       fixed: 93333.0
@@ -684,8 +704,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.558
     fmax_mhz: 80.37
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   obi:
     base:
       fixed: 3711.06
@@ -695,8 +714,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 16.6
     fmax_mhz: 294.12
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   onew:
     base:
       fixed: 4891.0
@@ -706,8 +724,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.434
     fmax_mhz: 104.54
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  opi:
+    base:
+      fixed: 15548.66
+    cells: 2175
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 16.9
+    fmax_mhz: 322.58
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   otbn:
     base:
       fixed: 47797.0
@@ -717,8 +744,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 0.605
     fmax_mhz: 51.56
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pattgen:
     base:
       fixed: 7795.0
@@ -728,8 +754,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.592
     fmax_mhz: 96.08
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pcie:
     base:
       fixed: 49261.0
@@ -739,8 +764,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.744
     fmax_mhz: 65.55
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pflash:
     base:
       fixed: 4250.0
@@ -750,8 +774,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.468
     fmax_mhz: 94.95
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pinmux:
     base:
       fixed: 16812.0
@@ -761,8 +784,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 4.668
     fmax_mhz: 65.22
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pmu:
     base:
       fixed: 6205.0
@@ -772,8 +794,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.398
     fmax_mhz: 104.14
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ps2:
     base:
       fixed: 5762.0
@@ -783,8 +804,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.652
     fmax_mhz: 106.97
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   puf:
     base:
       fixed: 33092.0
@@ -794,8 +814,7 @@ entries:
     tns_ns: -9657.75
     slack_ns: -38.792
     fmax_mhz: 17.01
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   pwm:
     base:
       fixed: 9340.0
@@ -805,8 +824,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.853
     fmax_mhz: 98.55
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   qei:
     base:
       fixed: 8610.0
@@ -816,8 +834,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.269
     fmax_mhz: 93.19
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   qmem:
     base:
       fixed: 9691.8
@@ -827,8 +844,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 13.671
     fmax_mhz: 158.01
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rcu:
     base:
       fixed: 4030.0
@@ -838,8 +854,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.639
     fmax_mhz: 106.83
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rng:
     base:
       fixed: 3939.0
@@ -849,8 +864,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.321
     fmax_mhz: 103.32
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rocc:
     base:
       fixed: 9440.0
@@ -860,8 +874,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.706
     fmax_mhz: 88.54
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rom:
     base:
       fixed: 209.0
@@ -871,8 +884,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.771
     fmax_mhz: 191.24
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rtc:
     base:
       fixed: 9839.0
@@ -882,8 +894,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.297
     fmax_mhz: 103.06
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvcore:
     base:
       fixed: 184525.72
@@ -893,8 +904,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.156
     fmax_mhz: 101.59
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvdbg:
     base:
       fixed: 10965.52
@@ -904,8 +914,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.413
     fmax_mhz: 178.99
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   rvtrace:
     base:
       fixed: 42720.0
@@ -915,8 +924,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.237
     fmax_mhz: 92.91
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sata:
     base:
       fixed: 8217.0
@@ -926,8 +934,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.041
     fmax_mhz: 91.25
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   scsi:
     base:
       fixed: 84687.0
@@ -937,8 +944,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.448
     fmax_mhz: 94.77
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sdhci:
     base:
       fixed: 187203.0
@@ -948,8 +954,7 @@ entries:
     tns_ns: -1325155.12
     slack_ns: -323.036
     fmax_mhz: 2.92
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sdram:
     base:
       fixed: 7706.0
@@ -959,8 +964,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.41
     fmax_mhz: 178.89
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   serdes:
     base:
       fixed: 6148.0
@@ -970,8 +974,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.601
     fmax_mhz: 106.39
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   simdev:
     base:
       fixed: 9310.0
@@ -981,8 +984,17 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.134
     fmax_mhz: 84.27
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  sinc3:
+    base:
+      fixed: 9978.32
+    cells: 981
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 8.32
+    fmax_mhz: 85.62
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA 26Q4
   spacewire:
     base:
       fixed: 3268.0
@@ -992,8 +1004,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.693
     fmax_mhz: 97.02
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   spi:
     base:
       fixed: 13444.0
@@ -1003,8 +1014,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.176
     fmax_mhz: 101.79
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   spis:
     base:
       fixed: 11493.52
@@ -1014,8 +1024,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 14.209
     fmax_mhz: 172.69
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   sram:
     base:
       fixed: 2246058.0
@@ -1025,8 +1034,7 @@ entries:
     tns_ns: -1992240.12
     slack_ns: -62.944
     fmax_mhz: 12.06
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   syscon:
     base:
       fixed: 8502.0
@@ -1036,8 +1044,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.92
     fmax_mhz: 90.25
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tdc:
     base:
       fixed: 12164.0
@@ -1047,8 +1054,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.005
     fmax_mhz: 100.05
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tilelink:
     base:
       fixed: 28.78
@@ -1058,8 +1064,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 19.49
     fmax_mhz: 1960.78
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   timer:
     base:
       fixed: 8078.0
@@ -1069,8 +1074,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.182
     fmax_mhz: 92.44
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tpm:
     base:
       fixed: 5338.0
@@ -1080,8 +1084,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.279
     fmax_mhz: 93.27
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   tsi:
     base:
       fixed: 10905.0
@@ -1091,8 +1094,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.8
     fmax_mhz: 89.29
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   typec:
     base:
       fixed: 29638.0
@@ -1102,8 +1104,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 8.321
     fmax_mhz: 85.62
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   uart:
     base:
       fixed: 11774.0
@@ -1113,8 +1114,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.507
     fmax_mhz: 105.34
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ucie:
     base:
       fixed: 12237.99
@@ -1124,8 +1124,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.85
     fmax_mhz: 109.29
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ufs:
     base:
       fixed: 91349.0
@@ -1135,8 +1134,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.363
     fmax_mhz: 94.01
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   usb:
     base:
       fixed: 21418.0
@@ -1146,8 +1144,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 10.577
     fmax_mhz: 106.12
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   virtio:
     base:
       fixed: 19287.0
@@ -1157,8 +1154,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 7.317
     fmax_mhz: 78.85
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   wdt:
     base:
       fixed: 6922.0
@@ -1168,8 +1164,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 9.367
     fmax_mhz: 94.05
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   wishbone:
     base:
       fixed: 70.07
@@ -1179,8 +1174,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 19.15
     fmax_mhz: 1176.47
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xbar:
     base:
       fixed: 11755.02
@@ -1190,8 +1184,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 16.47
     fmax_mhz: 283.29
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xrabi:
     base:
       fixed: 1204.91
@@ -1201,8 +1194,7 @@ entries:
     tns_ns: 0.0
     slack_ns: 19.15
     fmax_mhz: 1176.47
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   xrchan:
     base:
       fixed: 3507.11
@@ -1212,5 +1204,4 @@ entries:
     tns_ns: 0.0
     slack_ns: 17.9
     fmax_mhz: 476.19
-    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post +
-      OpenROAD OpenSTA 26Q4
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
