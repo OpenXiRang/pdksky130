@@ -1,17 +1,23 @@
 platform: sky130hd
 design: mkGpioWrap_16
-toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys
-  0.68+post, KLayout 0.30.14)
-gds_bytes: 1471252
-gds_sha256: fc297978358ff846082bd0a697e6b679351a39c3aba637b2f0cf888207a87804
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest 26Q4-3723-ge545fa7c8a, Yosys 0.68+post, KLayout 0.30.14)
+gds_sha256: 9c2c6c7004cf6fe2ee38aa6f266469baf51976a8ded88d1e29982cf406b0d6f4
 klayout_top: mkGpioWrap_16
-klayout_cells: 67
-bbox_um:
-- 0.0
-- 0.0
-- 180.0
-- 180.0
+bbox_um: [0.0, 0.0, 180.0, 180.0]
 klayout_drc_deck: sky130hd/drc/sky130hd_drc.py
 klayout_drc_violations: 0
 klayout_lvs_deck: sky130hd/lvs/sky130hd_lvs.py
 klayout_lvs_status: match
+sta_corners:
+  note: ORFS bundles tt_025C_1v80.lib; fast/slow apply set_timing_derate 0.80/1.25 over extracted 6_final.spef
+  fast_derate_0p80: { worst_slack_max_ns: 10.04, worst_slack_min_ns: 0.39, tns_ns: 0.0 }
+  typ_1p80V_25C:    { worst_slack_max_ns: 9.55,  worst_slack_min_ns: 0.48, tns_ns: 0.0 }
+  slow_derate_1p25: { worst_slack_max_ns: 8.94,  worst_slack_min_ns: 0.59, tns_ns: 0.0 }
+psm_static_ir_drop:
+  total_power_w: 0.000384
+  vdd_worst_mv: 0.0394
+  vdd_pct: 0.002
+  vss_worst_mv: 0.0445
+  vss_pct: 0.002
+  limit_pct: 5.0
+sdf_files: { fast_bytes: 234496, typ_bytes: 234496, slow_bytes: 234496 }
