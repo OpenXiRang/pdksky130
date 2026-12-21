@@ -1,0 +1,68 @@
+package: designs/soc_thesis
+platform: sky130hd
+target_repo: OpenXiRang/pdksky130
+top_mpw: SocThesisMpw
+top_frame: FrameSocThesisMpw
+features:
+- smp_amp_dual_hart
+- coherent_l1_cache
+- noc_2x2_xy
+- eth_crc32_mac
+- safe_boot_rom
+- dft_jtag_idcode
+- upf_power_domains
+frequency_mhz: 50.0
+status: signed_off_orfs_rtl2gds
+toolchain: openroad/orfs:latest (OpenROAD 26Q4-3723-ge545fa7c8a, Yosys 0.68+post,
+  KLayout pya)
+die_area_um:
+- 0.0
+- 0.0
+- 360.0
+- 360.0
+core_area_um:
+- 20.0
+- 20.0
+- 340.0
+- 340.0
+place_density: 0.4
+hold_slack_margin_ns: 0.2
+design_area_um2: 26076.0
+utilization_pct: 26
+total_cells_with_fill: 13770
+sequential_cells: 475
+combinational_cells: 1181
+gds_file: 6_final.gds
+gds_bytes: 3757110
+gds_sha256: 61125ab64d0bcee230796e1e7ece3d616ce810c033907dfb639f0d1cf4a671b8
+final_lec_status: UNSAT (Circuits are IDENTICAL)
+klayout_drc_violations: 0
+klayout_lvs_status: match
+psm_static_ir_drop:
+  total_power_w: 0.00223
+  vdd_worst_mv: 0.0775
+  vdd_pct: 0.0
+  vss_worst_mv: 0.0743
+  vss_pct: 0.0
+  limit_pct: 5.0
+sta_corners:
+  note: ORFS bundles tt_025C_1v80.lib; fast/slow apply set_timing_derate 0.80/1.25
+    over extracted 6_final.spef
+  fast_0p80:
+    worst_slack_max_ns: 14.91
+    worst_slack_min_ns: 0.13
+    tns_ns: 0.0
+  typ_1p00:
+    worst_slack_max_ns: 14.57
+    worst_slack_min_ns: 0.21
+    tns_ns: 0.0
+  slow_1p25:
+    worst_slack_max_ns: 13.8
+    worst_slack_min_ns: 0.32
+    tns_ns: 0.0
+sdf_exported:
+- soc_thesis_fast_0p80.sdf
+- soc_thesis_typ_1p00.sdf
+- soc_thesis_slow_1p25.sdf
+unit_tb: PASS (idcode=20260130)
+frame_tb: PASS
