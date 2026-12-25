@@ -795,6 +795,16 @@ entries:
     slack_ns: 10.398
     fmax_mhz: 104.14
     source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
+  pqc:
+    base:
+      fixed: 61970.68
+    cells: 7536
+    sta: true
+    wns_ns: 0.0
+    tns_ns: 0.0
+    slack_ns: 7.75
+    fmax_mhz: 81.63
+    source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys 0.68+post + OpenROAD OpenSTA 26Q4
   ps2:
     base:
       fixed: 5762.0
