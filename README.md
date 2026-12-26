@@ -16,12 +16,17 @@
 
 ### Capabilities
 
-`provides`: `tech.sram`, `tech.pad`, `tech.clk`, `tech.pwr`, `tech.flow`.
+`provides`: `tech.sram`, `tech.pad`, `tech.clk`, `tech.pwr`, `tech.flow`, `tech.analog.stdcell_synth`.
 
 ### PriceABI Calibration
 
-- **Entries**: `109` packages measured (`sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys + OpenSTA `50 MHz`).
-- **Scope**: `109/109` `sta: true` (`WNS`/`TNS`/`slack_ns`/`fmax_mhz` all measured).
+- **Entries**: `120/120` measured packages (`price/pdksky130.yaml`, `sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys + OpenSTA `50 MHz`, `sta: true`, including `ipsec/pqc` at `81.63 MHz`).
+
+### Physical Signoff
+
+- `pnr/gpio` (`mkGpioWrap_16`): OpenROAD RTL-to-GDSII (`1,471,252` B, `180.0 x 180.0 um`), foundry `sky130hd_drc.py` `0` violations, foundry `sky130hd_lvs.py` `Netlists match`.
+- `pnr/{picorv32,rvcore,soc_mcu}`: full OpenROAD RTL-to-GDSII signoff (`mkSocMcu` `177,776,516` B, `2800.0 x 2800.0 um`, `0` DRC, `WNS=0.0 ns`, `TNS=0.0 ns`, worst slack `+2.28 ns`).
+- `designs/{soc_mcu,soc_thesis}` & synthesizable AMS (`ngspice` BSIM4 + KLayout/Magic LVS): verified in `asic-mcmm-signoff`.
 
 ### Usage
 
@@ -36,10 +41,3 @@ $ ran build <target> --target pdksky130
 ### License
 
 Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.0](LICENSE-MULAN).
-- OpenSTA (`50 MHz`): `109/109` entries measured (`sta: true`, WNS/TNS/Fmax); OpenROAD RTL-to-GDSII `mkGpioWrap_16` verified (`1471252` B, `180.0x180.0` um, sha256 `fc297978358f`).
-
-- Full RTL-to-GDSII PnR receipts (`pnr/gpio/`, `pnr/picorv32/`, `pnr/rvcore/`, `pnr/soc_mcu/` — `mkSocMcu` full SoC `177776516` B, `2800.0x2800.0` um, 0 DRC, WNS/TNS `0.0` ns, slack `2.28` ns).
-
-## KLayout DRC/LVS 签核
-
-- `pnr/gpio` (`mkGpioWrap_16`)：Foundry `sky130hd_drc.py` **0 违规**，Foundry `sky130hd_lvs.py` **LVS 通过**（`Netlists match`）。
