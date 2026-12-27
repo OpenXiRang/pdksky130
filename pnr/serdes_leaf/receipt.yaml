@@ -1,0 +1,34 @@
+platform: sky130hd
+design: mkSourceSyncDdrFormalTop
+source_repo: xrphy (0 upper-layer changes)
+toolchain: OpenROAD-flow-scripts (openroad/orfs:latest)
+gds_bytes: 791998
+gds_sha256: 863ddde21502957593f5413148015cd653307d96851004a7b3ca6be8e194579d
+klayout_top: mkSourceSyncDdrFormalTop
+bbox_um:
+- 0.0
+- 0.0
+- 180.0
+- 180.0
+route_drc_violations: 0
+sta_corners:
+  fast_derate_0p80:
+    worst_slack_max_ns: 15.35
+    worst_slack_min_ns: 0.39
+    tns_ns: 0.0
+  typ_1p80V_25C:
+    worst_slack_max_ns: 14.18
+    worst_slack_min_ns: 0.49
+    tns_ns: 0.0
+  slow_derate_1p25:
+    worst_slack_max_ns: 12.72
+    worst_slack_min_ns: 0.61
+    tns_ns: 0.0
+psm_static_ir_drop:
+  total_power_w: 0.000218
+  vdd_worst_mv: 0.0294
+  vdd_pct: 0.002
+  vss_worst_mv: 0.0296
+  vss_pct: 0.002
+  limit_pct: 5.0
+klayout_note: ORFS 5_route_drc.rpt = 0 B; standalone klayout CLI not bundled in openroad/orfs:latest

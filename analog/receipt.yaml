@@ -4,10 +4,17 @@ xr_tech_003_parity:
   delay_line: PASS
   ring_osc: PASS
   power_stage: PASS
+  serdes_pi: PASS
+  serdes_fe: PASS
+  serdes_diffio: PASS
 ngspice_bsim4:
   tool: ngspice-45.2 (KLU)
-  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships CDL without foundry .lib.spice)
-  delay_line_ps: [138.6, 316.3, 473.4]
+  model_note: generic 130nm BSIM4 level=54 v4.8.2 characterization card (ORFS ships
+    CDL without foundry .lib.spice)
+  delay_line_ps:
+  - 138.6
+  - 316.3
+  - 473.4
   delay_monotonic: true
   ring_osc_5stg_period_ns: 1.4122
   ring_osc_5stg_freq_mhz: 708.1
@@ -18,4 +25,19 @@ klayout_lvs_digital_ref:
   macro: mkGpioWrap_16
   deck: sky130hd_lvs.py (ORFS sky130hd)
   status: PASS
-  verdict: "INFO : Congratulations! Netlists match."
+  verdict: 'INFO : Congratulations! Netlists match.'
+serdes_ngspice_bsim4:
+  vdd_v: 1.8
+  pi_code_steps:
+  - 0
+  - 16
+  - 32
+  - 48
+  pi_delay_ps:
+  - 102.57
+  - 135.15
+  - 165.57
+  - 194.71
+  delay_monotonic: true
+  diff_eye_vpp_mv: 2177.2
+  tx_trise_20_80_ps: 26.37
