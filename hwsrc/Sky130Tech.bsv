@@ -321,5 +321,90 @@ module mkSky130SerdesDiffIo(TechDiffIoIfc#(lanes))
   endmethod
   method Bit#(lanes) losDetect = (txEnR && term50R && cmEnR) ? 0 : ~0;
 endmodule
+module mkSky130Bgr(TechBgrIfc);
+  Reg#(Bool)    enR   <- mkReg(False);
+  Reg#(Bit#(4)) trimR <- mkReg(0);
+  Wire#(Bool)    wEn   <- mkDWire(False);
+  Wire#(Bit#(4)) wTrim <- mkDWire(0);
+
+  rule upd;
+    enR   <= wEn;
+    trimR <= wTrim;
+  endrule
+
+  method Action enable(Bool en, Bit#(4) trimCode);
+    wEn   <= en;
+    wTrim <= trimCode;
+  endmethod
+  method Bool     bgrReady = enR;
+  method Bit#(12) vrefMv   = enR ? (12'd1192 + zeroExtend(trimR)) : 12'd0;
+endmodule
+
+module mkSky130Por(TechPorIfc);
+  Reg#(Bit#(2)) lvlR <- mkReg(0);
+  Wire#(Bit#(2)) wLvl <- mkDWire(0);
+
+  rule upd;
+    lvlR <= wLvl;
+  endrule
+
+  method Action porThreshold(Bit#(2) lvl);
+    wLvl <= lvl;
+  endmethod
+  method Bool porResetN    = True;
+  method Bool brownoutWarn = (lvlR == 2'b11);
+endmodule
+
+module mkSky130Comp(TechCompIfc);
+  Reg#(Bool) outR <- mkReg(False);
+  Wire#(Bool) wEn  <- mkDWire(False);
+  Wire#(Bit#(6)) wRef <- mkDWire(0);
+  Wire#(Bool) wPol <- mkDWire(False);
+
+  rule upd;
+    Bool raw = wEn && (wRef < 6'd32);
+    outR <= wPol ? !raw : raw;
+  endrule
+
+  method Action configure(Bool en, Bit#(6) refTap, Bool hystEn, Bool polInv);
+    wEn  <= en;
+    wRef <= refTap;
+    wPol <= polInv;
+  endmethod
+  method Bool compOut = outR;
+endmodule
+
+module mkSky130SarFrontend(TechSarFrontendIfc#(bits))
+    provisos (Add#(1, _a, bits));
+  Reg#(Bool) decR <- mkReg(False);
+  Wire#(Bool) wSh <- mkDWire(False);
+  Wire#(Bit#(bits)) wCode <- mkDWire(0);
+
+  rule upd;
+    if (!wSh)
+      decR <= (wCode < (1 << (valueOf(bits) - 1)));
+  endrule
+
+  method Action driveDac(Bool sampleHold, Bit#(bits) dacCode, Bit#(4) chSel);
+    wSh   <= sampleHold;
+    wCode <= dacCode;
+  endmethod
+  method Bool compDecision = decR;
+endmodule
+
+module mkSky130DacFrontend(TechDacFrontendIfc#(bits))
+    provisos (Add#(1, _a, bits));
+  Reg#(Bool) rdyR <- mkReg(False);
+  Wire#(Bool) wEn <- mkDWire(False);
+
+  rule upd;
+    rdyR <= wEn;
+  endrule
+
+  method Action driveCode(Bool en, Bit#(bits) code);
+    wEn <= en;
+  endmethod
+  method Bool dacReady = rdyR;
+endmodule
 
 endpackage

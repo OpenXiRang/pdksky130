@@ -17,6 +17,11 @@ module mkSky130TechTb(Empty);
   TechFrontEndIfc#(2, 4, 4) sfe    <- mkSky130SerdesFrontEnd;
   TechDiffIoIfc#(2)         sio    <- mkSky130SerdesDiffIo;
 
+  TechBgrIfc              bgr    <- mkSky130Bgr;
+  TechPorIfc              por    <- mkSky130Por;
+  TechCompIfc             cmp    <- mkSky130Comp;
+  TechSarFrontendIfc#(12) sar    <- mkSky130SarFrontend;
+  TechDacFrontendIfc#(12) dac    <- mkSky130DacFrontend;
   Reg#(Bit#(4)) st <- mkReg(0);
 
   rule drive;
@@ -34,6 +39,12 @@ module mkSky130TechTb(Empty);
     clk.setDiv(4, False);
     pwr.ctrl(True, False, False);
     phy.laneCtrl(True, True, 0);
+    bgr.enable(True, 4'd8);
+    por.porThreshold(2'd1);
+    cmp.configure(True, 6'd16, True, False);
+    sar.driveDac(False, 12'h100, 4'd0);
+    dac.driveCode(True, 12'h555);
+
 
     if (st == 0) begin
       serdes.laneCtrl(True, True, 3'd2, 2'b11);
@@ -90,6 +101,10 @@ module mkSky130TechTb(Empty);
       end
       if (!serdes.pllLock || serdes.cdrLock != 2'b11 || serdes.rxSym != {10'h0FA, 10'h305}) begin
         $display("FAIL Sky130 SerDes PMA pll=%b cdr=%b rx=%h", serdes.pllLock, serdes.cdrLock, serdes.rxSym);
+        $finish(1);
+      end
+      if (!bgr.bgrReady || bgr.vrefMv != 12'd1200 || !por.porResetN || !cmp.compOut || !sar.compDecision || !dac.dacReady) begin
+        $display("FAIL Sky130 AMS check");
         $finish(1);
       end
       $display("PASS Sky130TechTb: TechAbi + all-digital SerDes PMA verified");
