@@ -20,13 +20,13 @@
 
 ### PriceABI Calibration
 
-- **Entries**: `120/120` measured packages (`price/pdksky130.yaml`, `sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys + OpenSTA `50 MHz`, `sta: true`, including `ipsec/pqc` at `81.63 MHz`).
+- **Entries**: `122/122` measured packages (`price/pdksky130.yaml`, `sky130_fd_sc_hd__tt_025C_1v80.lib` + Yosys + OpenSTA `50 MHz`, `sta: true`, including `ipsec/pqc` at `81.63 MHz`).
 
 ### Physical Signoff
 
 - `pnr/gpio` (`mkGpioWrap_16`): OpenROAD RTL-to-GDSII (`1,471,252` B, `180.0 x 180.0 um`), foundry `sky130hd_drc.py` `0` violations, foundry `sky130hd_lvs.py` `Netlists match`.
 - `pnr/{picorv32,rvcore,soc_mcu}`: full OpenROAD RTL-to-GDSII signoff (`mkSocMcu` `177,776,516` B, `2800.0 x 2800.0 um`, `0` DRC, `WNS=0.0 ns`, `TNS=0.0 ns`, worst slack `+2.28 ns`).
-- `designs/{soc_mcu,soc_thesis}` & synthesizable AMS (`ngspice` BSIM4 + KLayout/Magic LVS): verified in `asic-mcmm-signoff`.
+- `designs/{soc_mcu,soc_thesis}` & 6-view native AMS macros (`bgr`, `por`, `comp`, `sar_cdac`, `rdac`) & synthesizable AMS (`ngspice` BSIM4 + KLayout/Magic LVS): verified in `asic-mcmm-signoff`.
 
 ### Usage
 
