@@ -1337,21 +1337,21 @@ entries:
       OpenROAD OpenSTA 26Q4
   acmp:
     base:
-      fixed: 2941.57
-    cells: 392
+      fixed: 4498.06
+    cells: 613
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 16.7
-    fmax_mhz: 303.03
+    slack_ns: 15.83
+    fmax_mhz: 239.81
     source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA
   ble:
     base:
-      fixed: 7211.92
-    cells: 898
+      fixed: 29396.94
+    cells: 3830
     sta: true
     wns_ns: 0.0
     tns_ns: 0.0
-    slack_ns: 16.06
-    fmax_mhz: 253.81
+    slack_ns: 7.22
+    fmax_mhz: 78.25
     source: sky130_fd_sc_hd__tt_025C_1v80.lib (ORFS sky130hd) + Yosys + OpenROAD OpenSTA
